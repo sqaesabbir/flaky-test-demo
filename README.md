@@ -64,4 +64,4 @@ Java 17, Selenium WebDriver 4, TestNG 7, Maven, GitHub Actions
 ## Author
 
 **Md. Sabbir Hossain** — Software Quality Assurance Engineer
-[LinkedIn](https://www.linkedin.com/in/sqaesabbir/) | [Blog](https://sabbir-hossain.xyz/blog)
+[LinkedIn](https://www.linkedin.com/in/sqaesabbir/) | [Blog](https://sabbir-hossain.xyz/blog/flaky-tests-quarantine-fix-or-delete)
